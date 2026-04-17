@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+button{
+    font-size: medium;
+    cursor: pointer;
+    border-color: black;
+    border-spacing: 4cm;
+    color: rgb(75, 51, 211);
+}

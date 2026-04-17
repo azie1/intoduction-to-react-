@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 320px;
+  padding: 24px;
+  border-radius: 16px;
+  background: white;
+  font-family: system-ui, sans-serif;
+  border: 1px solid #ddd;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.role {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.details {
+  margin-bottom: 20px;
+}

@@ -1,0 +1,9 @@
+.card {
+  width: 320px;
+  padding: 24px;
+  border-radius: 16px;
+  background: white;
+  font-family: system-ui, sans-serif;
+ box-shadow: rgba(3, 102, 214, 0.3)
+  0px 0px 0px 3px;;
+}
